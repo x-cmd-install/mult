@@ -47,12 +47,12 @@ Total: **977** lines of code across **21** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-10-01 | 0 | 3 | 0 | 0 | 0 | 3 |
-| last180d | 2026-07-03 | 1 | 12 | 0 | 1 | 0 | 15 |
-| 360d | 2026-01-04 | 1 | 28 | 0 | 1 | 0 | 33 |
-| last720d | 2025-01-09 | 3 | 54 | 0 | 2 | 0 | 81 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-10-02 | 0 | 3 | 0 | 0 | 0 | 3 |
+| last180d | 2026-07-04 | 1 | 12 | 0 | 1 | 0 | 15 |
+| 360d | 2026-01-05 | 1 | 28 | 0 | 1 | 0 | 33 |
+| last720d | 2025-01-10 | 3 | 54 | 0 | 2 | 0 | 81 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for mult lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:10:21Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:10:20Z._
